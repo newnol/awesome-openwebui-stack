@@ -8,7 +8,7 @@
 
 ## Quick start (run Open WebUI in a few minutes)
 
-> **Reference example, not production-ready.** Proposed release candidates (reviewed 2026-11-12): Open WebUI `v0.13.3`, LiteLLM `v1.109.1`, Open Terminal `0.17.7`. This combination has **not** been deployment-tested. Production operators should additionally verify image signatures/digests, test the stack and take backups before upgrades.
+> **Reference example, not production-ready.** Proposed release candidates (reviewed 2026-12-07): Open WebUI `v0.13.5`, LiteLLM `v1.112.2`, Open Terminal `0.19.0`. This combination has **not** been deployment-tested. Production operators should additionally verify image signatures/digests, test the stack and take backups before upgrades.
 
 Do everything **from this folder** (where `docker-compose.yml` lives). Get this folder with a **full clone**, a **sparse clone**, **`svn export`**, or a **folder ZIP** (see step **0**), then **one copy step** for the example files, edit two files, and start Docker.
 
@@ -149,7 +149,7 @@ docker compose pull && docker compose up -d   # apply updated pinned tags
 - WebUI, LiteLLM and Open Terminal bind to loopback on the host; only trusted workloads should join the existing external `ai-network`. Restrict request paths that carry user-identity headers before enabling LiteLLM header mappings.
 - Open Terminal executes commands; do not mount host Docker sockets or sensitive directories for untrusted workloads. Restrict egress and API keys.
 - Release tags improve predictability over `latest`, but are **not** cryptographically immutable digest pins. PostgreSQL still tracks the `16` major line; resolve verified digests for strict reproducibility.
-- Release references: [Open WebUI v0.13.3](https://github.com/open-webui/open-webui/releases/tag/v0.13.3), [Open WebUI v0.13.0 migrations/security](https://github.com/open-webui/open-webui/releases/tag/v0.13.0), [LiteLLM v1.109.1](https://github.com/BerriAI/litellm/releases/tag/v1.109.1), [Open Terminal v0.17.7](https://github.com/open-webui/open-terminal/releases/tag/v0.17.7).
+- Release references: [Open WebUI v0.13.5](https://github.com/open-webui/open-webui/releases/tag/v0.13.5), [Open WebUI v0.13.0 migrations/security](https://github.com/open-webui/open-webui/releases/tag/v0.13.0), [LiteLLM v1.112.2](https://github.com/BerriAI/litellm/releases/tag/v1.112.2), [Open Terminal v0.19.0](https://github.com/open-webui/open-terminal/releases/tag/v0.19.0).
 
 ## Use case
 
