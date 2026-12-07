@@ -133,7 +133,7 @@ docker compose config --quiet
 docker compose pull && docker compose up -d   # apply updated pinned tags
 ```
 
-**Upgrade warning:** Back up the `open-webui` and `postgres_data` volumes and record existing image digests before upgrading. Open WebUI 0.13.0 includes database schema migrations, so rolling back an image is *not* a database rollback. LiteLLM 1.109.x also changes fallback targets and caching: review [action-required items](https://github.com/BerriAI/litellm/releases/tag/v1.109.0) against your real `config.yaml`. Restore both images and data from backup if migration fails.
+**Upgrade warning:** Back up the `open-webui` and `postgres_data` volumes and record existing image digests before upgrading. Open WebUI 0.13.0 includes database schema migrations, so rolling back an image is *not* a database rollback. LiteLLM 1.109.x also changes fallback targets and caching: review [action-required items](https://github.com/BerriAI/litellm/releases/tag/v1.109.0) against your real `config.yaml`. Restore both images and data from backup if migration fails. Since PostgreSQL 18, the official image keeps data under `/var/lib/postgresql/<major>/docker`, so the named volume mounts at `/var/lib/postgresql`; a PostgreSQL major-version bump on an existing volume needs `pg_dump`/`pg_restore` or `pg_upgrade`, not just a tag change.
 
 ### Troubleshooting (short)
 
@@ -148,8 +148,8 @@ docker compose pull && docker compose up -d   # apply updated pinned tags
 - The Compose example no longer supplies fallback credentials. Fill `POSTGRES_PASSWORD`, `OPEN_TERMINAL_API_KEY`, `LITELLM_MASTER_KEY`, and `WEBUI_SECRET_KEY` in a private `.env`.
 - WebUI, LiteLLM and Open Terminal bind to loopback on the host; only trusted workloads should join the existing external `ai-network`. Restrict request paths that carry user-identity headers before enabling LiteLLM header mappings.
 - Open Terminal executes commands; do not mount host Docker sockets or sensitive directories for untrusted workloads. Restrict egress and API keys.
-- Release tags improve predictability over `latest`, but are **not** cryptographically immutable digest pins. PostgreSQL still tracks the `16` major line; resolve verified digests for strict reproducibility.
-- Release references: [Open WebUI v0.13.5](https://github.com/open-webui/open-webui/releases/tag/v0.13.5), [Open WebUI v0.13.0 migrations/security](https://github.com/open-webui/open-webui/releases/tag/v0.13.0), [LiteLLM v1.112.2](https://github.com/BerriAI/litellm/releases/tag/v1.112.2), [Open Terminal v0.19.0](https://github.com/open-webui/open-terminal/releases/tag/v0.19.0).
+- Release tags improve predictability over `latest`, but are **not** cryptographically immutable digest pins. PostgreSQL tracks the `19` major line; resolve verified digests for strict reproducibility.
+- Release references: [Open WebUI v0.13.5](https://github.com/open-webui/open-webui/releases/tag/v0.13.5), [Open WebUI v0.13.0 migrations/security](https://github.com/open-webui/open-webui/releases/tag/v0.13.0), [LiteLLM v1.112.2](https://github.com/BerriAI/litellm/releases/tag/v1.112.2), [Open Terminal v0.19.0](https://github.com/open-webui/open-terminal/releases/tag/v0.19.0), [PostgreSQL 19](https://www.postgresql.org/about/news/postgresql-19-released-3449/).
 
 ## Use case
 
@@ -175,7 +175,7 @@ Document the machine (or VM) that runs this stack so others can size and reprodu
 | **RAM** | 16 GB (Open WebUI + LiteLLM + light RAG workers) | |
 | **Disk** | 80 GB SSD (SQLite + uploads + vector index) | |
 | **GPU** | None (API-only models) or note if you run local embed/rerank | |
-| **OS** | Ubuntu 22.04 LTS | |
+| **OS** | Ubuntu 26.04 LTS | |
 | **Network** | Public IPv4 + TLS termination (reverse proxy) | |
 
 > **Note:** If **Mistral OCR**, **local embeddings**, or **rerank** run on-box, increase RAM/CPU or add a GPU line here. API-only RAG steps can stay small.
@@ -186,8 +186,8 @@ Document the machine (or VM) that runs this stack so others can size and reprodu
 
 - **`.env` / `.env.example`** — secrets and compose substitution; see Quick start.  
 - **`config.yaml` / `config.yaml.example`** — LiteLLM proxy config.  
-- **Postgres volume** `postgres_data` is a normal named volume. To attach an existing volume, edit the bottom of `docker-compose.yml` (`external: true` + `name: …`).  
-- **Port 5432** is exposed for Postgres — tighten firewall in production or drop the `ports:` section on `db` if only internal access is needed.
+- **Postgres volume** `postgres_data` is a normal named volume mounted at `/var/lib/postgresql` (PostgreSQL 18+ images store data under `/var/lib/postgresql/<major>/docker`). To attach an existing volume, edit the bottom of `docker-compose.yml` (`external: true` + `name: …`).  
+- **Postgres is not published on the host**: the `db` service has no `ports:` section, so port 5432 is reachable only from other containers on `ai-network`.
 
 ## List of tools
 
