@@ -175,7 +175,7 @@ Document the machine (or VM) that runs this stack so others can size and reprodu
 | **RAM** | 16 GB (Open WebUI + LiteLLM + light RAG workers) | |
 | **Disk** | 80 GB SSD (SQLite + uploads + vector index) | |
 | **GPU** | None (API-only models) or note if you run local embed/rerank | |
-| **OS** | Ubuntu 22.04 LTS | |
+| **OS** | Ubuntu 26.04 LTS | |
 | **Network** | Public IPv4 + TLS termination (reverse proxy) | |
 
 > **Note:** If **Mistral OCR**, **local embeddings**, or **rerank** run on-box, increase RAM/CPU or add a GPU line here. API-only RAG steps can stay small.

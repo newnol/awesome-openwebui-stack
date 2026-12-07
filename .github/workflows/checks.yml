@@ -18,11 +18,11 @@ jobs:
     name: Catalog validation and unit tests
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: '22'
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
       - run: node --test tests/catalog.test.mjs tests/compose.test.mjs
@@ -39,7 +39,7 @@ jobs:
       - run: python -m pip install jsonschema==4.26.0
       - run: python scripts/check_schema.py
       - name: Upload static site for review
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: site-preview
           retention-days: 7
@@ -63,10 +63,10 @@ jobs:
 
   browser:
     name: Browser regression tests
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
       - run: python -m pip install -r requirements-dev.txt
@@ -74,7 +74,7 @@ jobs:
       - run: python -m unittest discover -s tests -p 'browser_test.py' -v
       - name: Upload browser screenshots
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: browser-screenshots
           path: test-results/
@@ -85,9 +85,9 @@ jobs:
     name: Dead link check
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Check links with lychee
-        uses: lycheeverse/lychee-action@v2
+        uses: lycheeverse/lychee-action@v2.9.0
         with:
           args: --no-progress --verbose --exclude-path _sidebar.md './**/*.md'
           fail: true
@@ -96,8 +96,8 @@ jobs:
     name: Markdown lint
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Lint markdown with markdownlint-cli2
-        uses: DavidAnson/markdownlint-cli2-action@v19
+        uses: DavidAnson/markdownlint-cli2-action@v25
         with:
           globs: '**/*.md'
