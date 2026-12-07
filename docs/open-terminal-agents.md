@@ -1,20 +1,20 @@
 # Coding agents through Open Terminal
 
-> Source review: **2026-11-12**. This is a guide to documented upstream capabilities, **not** an installation test, support guarantee, or security certification.
+> Source review: **2026-12-07**. This is a guide to documented upstream capabilities, **not** an installation test, support guarantee, or security certification.
 
 Open WebUI can connect to an [Open Terminal](https://github.com/open-webui/open-terminal) instance and show agent CLIs installed in that terminal. This is distinct from calling a normal LLM provider through LiteLLM or installing a third-party Open WebUI function.
 
 ## Versions and evidence
 
-- [Open WebUI v0.13.3](https://github.com/open-webui/open-webui/releases/tag/v0.13.3) supports agent selection and scheduled agent automations. Open WebUI 0.13.0 introduced tabbed file/terminal/browser workspaces and multi-model sub-agents.
-- [Open Terminal v0.17.0](https://github.com/open-webui/open-terminal/releases/tag/v0.17.0) documented agent adapters for Codex, Claude Code, Cursor, Grok, OpenCode, Cline, Gemini CLI and Pi. See the current [upstream README](https://github.com/open-webui/open-terminal) for exact CLI protocols.
+- [Open WebUI v0.13.5](https://github.com/open-webui/open-webui/releases/tag/v0.13.5) supports agent selection and scheduled agent automations. Open WebUI 0.13.0 introduced tabbed file/terminal/browser workspaces and multi-model sub-agents.
+- [Open Terminal v0.19.0](https://github.com/open-webui/open-terminal/releases/tag/v0.19.0) documents agent adapters for Codex, Claude Code, Cursor, Grok, OpenCode, Cline, Gemini CLI and Pi (available since v0.17.0). See the current [upstream README](https://github.com/open-webui/open-terminal) for exact CLI protocols.
 - [Open Terminal v0.17.7](https://github.com/open-webui/open-terminal/releases/tag/v0.17.7) adds an optional startup directory and setup script.
 
 These are upstream release observations, **not** proof that all three components work together in this repository's Compose example.
 
 ## 1. Choose a trusted terminal
 
-The existing [reference Compose stack](../stacks/openwebui-stack/README.md) supplies a standard Open Terminal container; it does **not** necessarily include agent CLIs. For an agent-capable Docker image, upstream documents an `agents` flavor that bundles Codex and Claude Code. Its build workflow also publishes versioned `-agents` tags (for example `0.17.7-agents`); confirm the image tag exists before selecting it. Other CLIs must be installed and authenticated separately.
+The existing [reference Compose stack](../stacks/openwebui-stack/README.md) supplies a standard Open Terminal container; it does **not** necessarily include agent CLIs. For an agent-capable Docker image, upstream documents an `agents` flavor that bundles Codex and Claude Code. Its build workflow also publishes versioned `-agents` tags (for example `0.19.0-agents`); confirm the image tag exists before selecting it. Other CLIs must be installed and authenticated separately.
 
 Do not enable host Docker socket mounts just to make coding agents work. Use a throwaway workspace and the narrowest mounts, credentials and network privileges needed.
 
@@ -37,7 +37,7 @@ Start with a read-only prompt in a disposable repository, confirm tool approvals
 
 ## 4. Automations and multi-model agents
 
-Open WebUI 0.13.3 can attach coding agents to saved automations with a terminal and working folder; failed availability checks stop the scheduled run. This is a built-in Open WebUI feature and is **not** an extra third-party pipe. Open WebUI 0.13.0 also documents multi-model sub-agent selection; that feature is separate from Open Terminal's CLI agents.
+Open WebUI 0.13.5 can attach coding agents to saved automations with a terminal and working folder; failed availability checks stop the scheduled run. This is a built-in Open WebUI feature and is **not** an extra third-party pipe. Open WebUI 0.13.0 also documents multi-model sub-agent selection; that feature is separate from Open Terminal's CLI agents.
 
 For a hosted WebUI and a local machine, upstream documents using **Tether** to reach saved Open Terminal connections without exposing a public terminal address. Check the matching Open WebUI / Tether / Open Terminal versions and keep the terminal key private.
 
@@ -49,4 +49,4 @@ For a hosted WebUI and a local machine, upstream documents using **Tether** to r
 - Back up Open WebUI's data before upgrading across database migrations. Never treat upgrading a Docker tag as a tested rollback mechanism.
 - Record exact app/image/CLI versions, a test prompt, logs and expected versus observed behavior before claiming an integration is **runtime tested**.
 
-Sources: [Open Terminal deployment and agents documentation](https://github.com/open-webui/open-terminal/blob/main/docs/deployment.md), [Open WebUI v0.13.0](https://github.com/open-webui/open-webui/releases/tag/v0.13.0), [Open WebUI v0.13.3](https://github.com/open-webui/open-webui/releases/tag/v0.13.3).
+Sources: [Open Terminal deployment and agents documentation](https://github.com/open-webui/open-terminal/blob/main/docs/deployment.md), [Open WebUI v0.13.0](https://github.com/open-webui/open-webui/releases/tag/v0.13.0), [Open WebUI v0.13.5](https://github.com/open-webui/open-webui/releases/tag/v0.13.5).

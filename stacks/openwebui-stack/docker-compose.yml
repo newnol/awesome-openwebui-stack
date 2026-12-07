@@ -1,6 +1,6 @@
 services:
   open-webui:
-    image: ghcr.io/open-webui/open-webui:v0.13.3
+    image: ghcr.io/open-webui/open-webui:v0.13.5
     container_name: open-webui
     ports:
       - "127.0.0.1:3000:8080"
@@ -18,7 +18,7 @@ services:
       - ai-network
 
   open-terminal:
-    image: ghcr.io/open-webui/open-terminal:0.17.7
+    image: ghcr.io/open-webui/open-terminal:0.19.0
     container_name: open-terminal
     ports:
       - "127.0.0.1:18000:8000"
@@ -31,7 +31,7 @@ services:
       - ai-network
 
   litellm:
-    image: ghcr.io/berriai/litellm:v1.109.1
+    image: ghcr.io/berriai/litellm:v1.112.2
     volumes:
       - ./config.yaml:/app/litellm-config.yaml
     command: ["--config", "/app/litellm-config.yaml"]
