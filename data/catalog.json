@@ -200,10 +200,10 @@
     ],
     "summary": "Use a self-hosted metasearch service with Open WebUI web search.",
     "source": "https://github.com/searxng/searxng",
-    "guide": "https://docs.openwebui.com/features/chat-conversations/web-search/providers/searxng/",
+    "guide": "https://docs.openwebui.com/features/web-search/",
     "status": "documented",
     "reviewed": "2026-10-27",
-    "evidence": "https://docs.openwebui.com/features/chat-conversations/web-search/providers/searxng/",
+    "evidence": "https://docs.openwebui.com/features/web-search/",
     "review_note": "Provider integration guide inspected; this is not an upstream-supported deployment guarantee.",
     "compatibility": "Community-contributed setup guide hosted by Open WebUI; no runtime test.",
     "requirements": [

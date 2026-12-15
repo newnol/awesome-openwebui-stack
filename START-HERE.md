@@ -55,4 +55,4 @@ A source-review date is not a release date or runtime-test date. See [review cri
 2. Use a non-production instance with non-sensitive test data and restricted credentials. Review code and permissions, especially for server-side Python, browsers or shell execution.
 3. Install using the upstream instructions, run its sample scenario, and record expected versus actual results. Remove the add-on and revoke test credentials when finished.
 
-The [official plugin documentation](https://docs.openwebui.com/features/extensibility/plugin/) explains extension concepts. Report outdated listings through [contributing](CONTRIBUTING.md); report implementation defects to the upstream project.
+The [official plugin documentation](https://docs.openwebui.com/getting-started/essentials/) explains extension concepts. Report outdated listings through [contributing](CONTRIBUTING.md); report implementation defects to the upstream project.

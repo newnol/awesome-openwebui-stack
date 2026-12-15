@@ -97,6 +97,6 @@ Use a self-hosted metasearch service with Open WebUI web search.
 | Safety | Search queries leave your instance for upstream engines. Review egress, rate limits and exposure of the search endpoint. |
 | License | See upstream license and service terms. |
 
-[Setup / documentation](https://docs.openwebui.com/features/chat-conversations/web-search/providers/searxng/) · [Source](https://github.com/searxng/searxng) · [Review evidence](https://docs.openwebui.com/features/chat-conversations/web-search/providers/searxng/)
+[Setup / documentation](https://docs.openwebui.com/features/web-search/) · [Source](https://github.com/searxng/searxng) · [Review evidence](https://docs.openwebui.com/features/web-search/)
 
 Provider integration guide inspected; this is not an upstream-supported deployment guarantee.
