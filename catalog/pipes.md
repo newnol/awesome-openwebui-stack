@@ -8,19 +8,19 @@
 
 ## Auto Router Model
 
-Legacy listing for model routing. Implementation is not available at the linked source.
+Route chat queries to configured models using keyword priority and embedding similarity, with a fallback model.
 
 | Field | Details |
 | --- | --- |
 | Type | pipe |
 | Use cases | multi-agent, automation |
-| Evidence | Implementation unavailable |
-| Source checked | 2026-10-27 |
-| Requirements | Implementation and provider configuration not published |
-| Compatibility | Unknown; no runtime test. |
-| Safety | Do not install code from unrelated mirrors to fill this missing implementation. |
-| License | See upstream license and service terms. |
+| Evidence | Source documented |
+| Source checked | 2026-12-15 |
+| Requirements | scikit-learn; numpy; httpx; OpenAI-compatible embedding endpoint and API key; Configured model IDs and fallback |
+| Compatibility | Requires a compatible Open WebUI pipe API and an OpenAI-compatible embedding endpoint; runtime compatibility untested. |
+| Safety | Query content is sent to the embedding provider; protect credentials, restrict model access and review routing costs and data policies. |
+| License | MIT (declared in upstream post). |
 
-[Setup / documentation](https://github.com/newnol/openwebui-extension) · [Source](https://github.com/newnol/openwebui-extension) · [Review evidence](https://api.github.com/repos/newnol/openwebui-extension/git/trees/7708ffdf65a3396d5dd50b8a2eec66f5f10ca356)
+[Setup / documentation](https://openwebui.com/posts/auto_router_model_8224dce3) · [Source](https://openwebui.com/posts/auto_router_model_8224dce3) · [Review evidence](https://openwebui.com/posts/auto_router_model_8224dce3)
 
-The linked default-branch tree contains README, LICENSE and .gitignore only; no installable implementation was found. Legacy listing retained, not recommended for installation.
+Community post and setup instructions inspected; v1.1.0. Full source not independently downloaded or executed.

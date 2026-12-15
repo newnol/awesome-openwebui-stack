@@ -8,9 +8,10 @@
 
 | Entry | Type | Use cases | Evidence |
 | --- | --- | --- | --- |
-| [Auto Router Model](pipes.md#auto-router-model) | pipe | multi-agent, automation | Implementation unavailable |
+| [Auto Router Model](pipes.md#auto-router-model) | pipe | multi-agent, automation | Source documented |
 | [Auto Tool Filter](tools.md#auto-tool-filter) | tool | multi-agent, automation | Implementation unavailable |
-| [Diagram Generator](tools.md#diagram-generator) | tool | coding, productivity | Implementation unavailable |
+| [Diagram Generator](tools.md#diagram-generator) | tool | coding, productivity | Source documented |
+| [Document Generator](tools.md#document-generator) | tool | productivity, automation | Source documented |
 | [LiteLLM](integrations.md#litellm) | integration | self-hosting, automation | Source documented |
 | [Ollama](integrations.md#ollama) | integration | self-hosting | Source documented |
 | [Open Terminal](integrations.md#open-terminal) | integration | coding, automation, self-hosting | Source documented |
@@ -20,6 +21,6 @@
 | [SheetProof](tools.md#sheetproof) | tool | productivity | Source documented |
 | [SheetProof Router](functions.md#sheetproof-router) | function | productivity, security | Source documented |
 | [YouTube Info](tools.md#youtube-info) | tool | research | Implementation unavailable |
-| [YouTube Transcript](tools.md#youtube-transcript) | tool | research, productivity | Implementation unavailable |
+| [YouTube Transcript](tools.md#youtube-transcript) | tool | research, productivity | Source documented |
 
 All listing data comes from [`data/catalog.json`](../data/catalog.json). Review dates refer to source inspection, not compatibility testing.

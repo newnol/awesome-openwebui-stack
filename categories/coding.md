@@ -6,7 +6,7 @@
 
 > Source documented means source or setup instructions were inspected, not runtime-tested or security-audited. Unavailable entries are historical references, not installation recommendations.
 
-- [Diagram Generator](../catalog/tools.md#diagram-generator) (tool; **Implementation unavailable**) - Legacy listing for architecture diagrams. Implementation is not available at the linked source.
+- [Diagram Generator](../catalog/tools.md#diagram-generator) (tool; **Source documented**) - Generate cloud architecture diagrams from Python diagrams code, including AWS, Azure, GCP, Kubernetes and on-premise nodes.
 - [Open Terminal](../catalog/integrations.md#open-terminal) (integration; **Source documented**) - Give model tools access to a separate shell and file workspace.
 - [Open Terminal Coding Agents](../catalog/integrations.md#open-terminal-coding-agents) (integration; **Source documented**) - Run CLI coding agents such as Codex, Claude Code, Gemini CLI and Pi through a connected Open Terminal in agent-capable Open WebUI.
 - [Open WebUI reference stack](../catalog/stacks.md#open-webui-reference-stack) (stack; **Example / not runtime-tested**) - Compose example combining Open WebUI, LiteLLM, Open Terminal and PostgreSQL.

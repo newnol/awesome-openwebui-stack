@@ -8,6 +8,11 @@
 
 | Nhu cầu | Đọc trước |
 | --- | --- |
+| Tạo tài liệu Word, Excel, PowerPoint | [Document Generator](catalog/tools.md#document-generator) |
+| Phân tích phụ đề YouTube | [YouTube Transcript](catalog/tools.md#youtube-transcript) |
+| Vẽ kiến trúc cloud | [Diagram Generator](catalog/tools.md#diagram-generator); lưu ý rủi ro thực thi code |
+| Tự động chọn model | [Auto Router Model](catalog/pipes.md#auto-router-model) |
+| Phân biệt các nhà cung cấp API | [Hướng dẫn cộng đồng](catalog/learning-resources.md#community-additions-welcome) |
 | Phân tích Excel, CSV | [SheetProof](catalog/tools.md#sheetproof) và [Router](catalog/functions.md#sheetproof-router) |
 | Dùng model cục bộ | [Ollama](catalog/integrations.md#ollama) |
 | Kết nối nhiều nhà cung cấp model | [LiteLLM](catalog/integrations.md#litellm) |

@@ -8,6 +8,11 @@ You do not need to clone this repository to discover an add-on. Choose a goal, i
 
 | I want to... | Read first |
 | --- | --- |
+| Generate Office files | [Document Generator](catalog/tools.md#document-generator) |
+| Analyze YouTube captions | [YouTube Transcript](catalog/tools.md#youtube-transcript) |
+| Draw cloud architecture | [Diagram Generator](catalog/tools.md#diagram-generator); review code execution risks |
+| Route to different models | [Auto Router Model](catalog/pipes.md#auto-router-model) |
+| Compare model API providers | [Community provider guide](catalog/learning-resources.md#community-additions-welcome) |
 | Analyze a spreadsheet | [SheetProof](catalog/tools.md#sheetproof) and its optional [Router](catalog/functions.md#sheetproof-router) |
 | Connect a local model | [Ollama](catalog/integrations.md#ollama) |
 | Connect several model providers | [LiteLLM](catalog/integrations.md#litellm) |
