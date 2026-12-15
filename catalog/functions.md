@@ -6,6 +6,25 @@
 
 > Source documented means source or setup instructions were inspected, not runtime-tested or security-audited. Unavailable entries are historical references, not installation recommendations.
 
+## Markdown Normalizer
+
+Repair common LLM output formatting issues in Markdown, code fences, LaTeX, tables and Mermaid diagrams.
+
+| Field | Details |
+| --- | --- |
+| Type | function |
+| Use cases | productivity, coding |
+| Evidence | Source documented |
+| Source checked | 2026-12-15 |
+| Requirements | Open WebUI admin access to install functions; pydantic; fastapi |
+| Compatibility | Open WebUI filter function API; exact supported version range not confirmed. |
+| Safety | Server-side Python modifies model output; review code and validate transformations on representative technical content before enabling globally. |
+| License | MIT (upstream repository). |
+
+[Setup / documentation](https://github.com/Fu-Jie/openwebui-extensions/blob/main/plugins/filters/markdown_normalizer/README.md) · [Source](https://github.com/Fu-Jie/openwebui-extensions/blob/main/plugins/filters/markdown_normalizer/markdown_normalizer.py) · [Review evidence](https://github.com/Fu-Jie/openwebui-extensions/blob/main/plugins/filters/markdown_normalizer/markdown_normalizer.py)
+
+Inspected upstream Python source header and implementation, installation README, version 1.2.9 and MIT repository license. Highlighted in official Community Plugins documentation. Upstream has test files; not independently executed.
+
 ## SheetProof Router
 
 Companion filter that routes spreadsheet chats to SheetProof and audits reported figures.

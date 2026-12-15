@@ -7,7 +7,6 @@
 > Source documented means source or setup instructions were inspected, not runtime-tested or security-audited. Unavailable entries are historical references, not installation recommendations.
 
 - [Auto Router Model](../catalog/pipes.md#auto-router-model) (pipe; **Source documented**) - Route chat queries to configured models using keyword priority and embedding similarity, with a fallback model.
-- [Auto Tool Filter](../catalog/tools.md#auto-tool-filter) (tool; **Implementation unavailable**) - Legacy listing for automatic tool selection. Artifact type and implementation need verification.
 - [Document Generator](../catalog/tools.md#document-generator) (tool; **Source documented**) - Create Word, Excel and PowerPoint files from chat and upload them to Open WebUI storage for download.
 - [LiteLLM](../catalog/integrations.md#litellm) (integration; **Source documented**) - Connect model providers through an OpenAI-compatible proxy endpoint.
 - [Open Terminal](../catalog/integrations.md#open-terminal) (integration; **Source documented**) - Give model tools access to a separate shell and file workspace.

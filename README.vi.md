@@ -12,6 +12,11 @@ Tìm theo nhu cầu, lọc theo loại và bằng chứng, so sánh tối đa ba
 
 **Đã xem nguồn không có nghĩa là đã chạy thử hay kiểm toán bảo mật.** Các mục chưa có implementation được giữ lại kèm cảnh báo và ẩn mặc định. Repo này không phải cửa hàng cài đặt tự động.
 
+## Công cụ nghiên cứu và định dạng
+
+- [arXiv Search](catalog/tools.md#arxiv-search) — tìm paper theo chủ đề.
+- [Markdown Normalizer](catalog/functions.md#markdown-normalizer) — sửa Markdown, LaTeX và Mermaid.
+
 ## Tiện ích từ Open WebUI Community
 
 - [YouTube Transcript](catalog/tools.md#youtube-transcript) — lấy phụ đề video.

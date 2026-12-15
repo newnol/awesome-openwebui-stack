@@ -8,6 +8,8 @@
 
 | Nhu cầu | Đọc trước |
 | --- | --- |
+| Tìm paper khoa học | [arXiv Search](catalog/tools.md#arxiv-search) |
+| Sửa lỗi Markdown, LaTeX, Mermaid | [Markdown Normalizer](catalog/functions.md#markdown-normalizer) |
 | Tạo tài liệu Word, Excel, PowerPoint | [Document Generator](catalog/tools.md#document-generator) |
 | Phân tích phụ đề YouTube | [YouTube Transcript](catalog/tools.md#youtube-transcript) |
 | Vẽ kiến trúc cloud | [Diagram Generator](catalog/tools.md#diagram-generator); lưu ý rủi ro thực thi code |

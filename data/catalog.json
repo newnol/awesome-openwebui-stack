@@ -24,27 +24,6 @@
     "license": "MIT (author-supplied source metadata)."
   },
   {
-    "id": "youtube-info",
-    "name": "YouTube Info",
-    "type": "tool",
-    "categories": [
-      "research"
-    ],
-    "summary": "Legacy listing for YouTube titles and descriptions. Implementation is not available at the linked source.",
-    "source": "https://github.com/newnol/openwebui-extension",
-    "guide": "https://github.com/newnol/openwebui-extension",
-    "status": "unavailable",
-    "reviewed": "2026-10-27",
-    "evidence": "https://api.github.com/repos/newnol/openwebui-extension/git/trees/7708ffdf65a3396d5dd50b8a2eec66f5f10ca356",
-    "review_note": "The linked default-branch tree contains README, LICENSE and .gitignore only; no installable implementation was found. Legacy listing retained, not recommended for installation.",
-    "compatibility": "Unknown; no runtime test.",
-    "requirements": [
-      "Implementation and browser dependencies not published"
-    ],
-    "risk": "Do not install code from unrelated mirrors to fill this missing implementation.",
-    "license": "See upstream license and service terms."
-  },
-  {
     "id": "diagram-generator",
     "name": "Diagram Generator",
     "type": "tool",
@@ -67,28 +46,6 @@
     ],
     "risk": "Executes model-generated Python; a code validator is not a sandbox. Review complete code and use a restricted isolated environment.",
     "license": "Check upstream source license before redistribution."
-  },
-  {
-    "id": "auto-tool-filter",
-    "name": "Auto Tool Filter",
-    "type": "tool",
-    "categories": [
-      "multi-agent",
-      "automation"
-    ],
-    "summary": "Legacy listing for automatic tool selection. Artifact type and implementation need verification.",
-    "source": "https://github.com/newnol/openwebui-extension",
-    "guide": "https://github.com/newnol/openwebui-extension",
-    "status": "unavailable",
-    "reviewed": "2026-10-27",
-    "evidence": "https://api.github.com/repos/newnol/openwebui-extension/git/trees/7708ffdf65a3396d5dd50b8a2eec66f5f10ca356",
-    "review_note": "The linked default-branch tree contains README, LICENSE and .gitignore only; no installable implementation was found. Legacy listing retained, not recommended for installation.",
-    "compatibility": "Unknown; no runtime test.",
-    "requirements": [
-      "Implementation and artifact type need verification"
-    ],
-    "risk": "Do not install code from unrelated mirrors to fill this missing implementation.",
-    "license": "See upstream license and service terms."
   },
   {
     "id": "auto-router-model",
@@ -336,5 +293,54 @@
     ],
     "risk": "Uses a user API key to upload files; protect credentials, verify file permissions and review complete code before installation.",
     "license": "MIT (declared in source preview)."
+  },
+  {
+    "id": "arxiv-search",
+    "name": "arXiv Search",
+    "type": "tool",
+    "categories": [
+      "research",
+      "productivity"
+    ],
+    "summary": "Find academic papers by topic via searchthearxiv.com and return titles, authors, abstracts and paper links.",
+    "source": "https://github.com/Haervwe/open-webui-tools/blob/main/tools/arxiv_search_tool.py",
+    "guide": "https://github.com/Haervwe/open-webui-tools#arxiv-search-tool",
+    "status": "documented",
+    "reviewed": "2026-12-15",
+    "evidence": "https://github.com/Haervwe/open-webui-tools/blob/main/tools/arxiv_search_tool.py",
+    "review_note": "Inspected upstream Python source (v0.3.2), Tools.search_papers implementation and MIT license. Current implementation uses searchthearxiv.com rather than the official arXiv API. Not runtime-tested.",
+    "compatibility": "Source header declares Open WebUI 0.6.0; newer versions and external endpoint availability untested.",
+    "requirements": [
+      "aiohttp",
+      "pydantic",
+      "Outbound access to searchthearxiv.com",
+      "Optional Open WebUI embeddings for semantic ranking"
+    ],
+    "risk": "Search terms are sent to an external service; avoid confidential queries, treat retrieved text as untrusted and verify paper metadata.",
+    "license": "MIT (upstream repository)."
+  },
+  {
+    "id": "markdown-normalizer",
+    "name": "Markdown Normalizer",
+    "type": "function",
+    "categories": [
+      "productivity",
+      "coding"
+    ],
+    "summary": "Repair common LLM output formatting issues in Markdown, code fences, LaTeX, tables and Mermaid diagrams.",
+    "source": "https://github.com/Fu-Jie/openwebui-extensions/blob/main/plugins/filters/markdown_normalizer/markdown_normalizer.py",
+    "guide": "https://github.com/Fu-Jie/openwebui-extensions/blob/main/plugins/filters/markdown_normalizer/README.md",
+    "status": "documented",
+    "reviewed": "2026-12-15",
+    "evidence": "https://github.com/Fu-Jie/openwebui-extensions/blob/main/plugins/filters/markdown_normalizer/markdown_normalizer.py",
+    "review_note": "Inspected upstream Python source header and implementation, installation README, version 1.2.9 and MIT repository license. Highlighted in official Community Plugins documentation. Upstream has test files; not independently executed.",
+    "compatibility": "Open WebUI filter function API; exact supported version range not confirmed.",
+    "requirements": [
+      "Open WebUI admin access to install functions",
+      "pydantic",
+      "fastapi"
+    ],
+    "risk": "Server-side Python modifies model output; review code and validate transformations on representative technical content before enabling globally.",
+    "license": "MIT (upstream repository)."
   }
 ]

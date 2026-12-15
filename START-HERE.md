@@ -8,6 +8,8 @@ You do not need to clone this repository to discover an add-on. Choose a goal, i
 
 | I want to... | Read first |
 | --- | --- |
+| Find academic papers | [arXiv Search](catalog/tools.md#arxiv-search) |
+| Repair Markdown output | [Markdown Normalizer](catalog/functions.md#markdown-normalizer) |
 | Generate Office files | [Document Generator](catalog/tools.md#document-generator) |
 | Analyze YouTube captions | [YouTube Transcript](catalog/tools.md#youtube-transcript) |
 | Draw cloud architecture | [Diagram Generator](catalog/tools.md#diagram-generator); review code execution risks |

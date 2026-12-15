@@ -69,3 +69,12 @@ test('malformed collections fail without throwing', () => {
   const data = fresh(); data[0].requirements = [null]; data[0].categories = [];
   assert.ok(validateCatalog(data).length);
 });
+
+test('unavailable filter remains functional with a synthetic historical entry', () => {
+  const data = fresh();
+  const historical = { ...data[0], id: 'synthetic-historical', name: 'Synthetic Historical', status: 'unavailable' };
+  data.push(historical);
+  assert.ok(!selectEntries(data, state()).some(e => e.id === historical.id));
+  assert.ok(selectEntries(data, state({ unavailable: true })).some(e => e.id === historical.id));
+  assert.ok(selectEntries(data, state({ status: 'unavailable' })).some(e => e.id === historical.id));
+});
