@@ -6,6 +6,6 @@
 
 > Source documented means source or setup instructions were inspected, not runtime-tested or security-audited. Unavailable entries are historical references, not installation recommendations.
 
+- [arXiv Search](../catalog/tools.md#arxiv-search) (tool; **Source documented**) - Find academic papers by topic via searchthearxiv.com and return titles, authors, abstracts and paper links.
 - [SearXNG](../catalog/integrations.md#searxng) (integration; **Source documented**) - Use a self-hosted metasearch service with Open WebUI web search.
-- [YouTube Info](../catalog/tools.md#youtube-info) (tool; **Implementation unavailable**) - Legacy listing for YouTube titles and descriptions. Implementation is not available at the linked source.
-- [YouTube Transcript](../catalog/tools.md#youtube-transcript) (tool; **Implementation unavailable**) - Legacy listing for fetching YouTube transcripts. Implementation is not available at the linked source.
+- [YouTube Transcript](../catalog/tools.md#youtube-transcript) (tool; **Source documented**) - Retrieve a video's available captions as plain text for summarization and analysis, with configurable language preferences.

@@ -6,6 +6,5 @@
 
 > Source documented means source or setup instructions were inspected, not runtime-tested or security-audited. Unavailable entries are historical references, not installation recommendations.
 
-- [Auto Router Model](../catalog/pipes.md#auto-router-model) (pipe; **Implementation unavailable**) - Legacy listing for model routing. Implementation is not available at the linked source.
-- [Auto Tool Filter](../catalog/tools.md#auto-tool-filter) (tool; **Implementation unavailable**) - Legacy listing for automatic tool selection. Artifact type and implementation need verification.
+- [Auto Router Model](../catalog/pipes.md#auto-router-model) (pipe; **Source documented**) - Route chat queries to configured models using keyword priority and embedding similarity, with a fallback model.
 - [Open Terminal Coding Agents](../catalog/integrations.md#open-terminal-coding-agents) (integration; **Source documented**) - Run CLI coding agents such as Codex, Claude Code, Gemini CLI and Pi through a connected Open Terminal in agent-capable Open WebUI.

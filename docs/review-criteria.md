@@ -28,4 +28,4 @@ There is currently no runtime-tested badge. A future testing program should reco
 
 ## Safety
 
-Tools and functions may execute code on the server; command-execution integrations can act on files and networks. See the [official filter security warning](https://docs.openwebui.com/features/extensibility/plugin/functions/filter/) and [Open Terminal security guide](https://docs.openwebui.com/features/open-terminal/advanced/security/). Listing an item does not replace code review, isolation, credential scoping or an organization's approval process.
+Tools and functions may execute code on the server; command-execution integrations can act on files and networks. See the [official filter security warning](https://docs.openwebui.com/features/functions/) and [Open Terminal security guide](https://docs.openwebui.com/features/open-terminal/advanced/security/). Listing an item does not replace code review, isolation, credential scoping or an organization's approval process.

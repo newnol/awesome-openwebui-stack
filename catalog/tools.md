@@ -6,43 +6,62 @@
 
 > Source documented means source or setup instructions were inspected, not runtime-tested or security-audited. Unavailable entries are historical references, not installation recommendations.
 
-## Auto Tool Filter
+## arXiv Search
 
-Legacy listing for automatic tool selection. Artifact type and implementation need verification.
+Find academic papers by topic via searchthearxiv.com and return titles, authors, abstracts and paper links.
 
 | Field | Details |
 | --- | --- |
 | Type | tool |
-| Use cases | multi-agent, automation |
-| Evidence | Implementation unavailable |
-| Source checked | 2026-10-27 |
-| Requirements | Implementation and artifact type need verification |
-| Compatibility | Unknown; no runtime test. |
-| Safety | Do not install code from unrelated mirrors to fill this missing implementation. |
-| License | See upstream license and service terms. |
+| Use cases | research, productivity |
+| Evidence | Source documented |
+| Source checked | 2026-12-15 |
+| Requirements | aiohttp; pydantic; Outbound access to searchthearxiv.com; Optional Open WebUI embeddings for semantic ranking |
+| Compatibility | Source header declares Open WebUI 0.6.0; newer versions and external endpoint availability untested. |
+| Safety | Search terms are sent to an external service; avoid confidential queries, treat retrieved text as untrusted and verify paper metadata. |
+| License | MIT (upstream repository). |
 
-[Setup / documentation](https://github.com/newnol/openwebui-extension) · [Source](https://github.com/newnol/openwebui-extension) · [Review evidence](https://api.github.com/repos/newnol/openwebui-extension/git/trees/7708ffdf65a3396d5dd50b8a2eec66f5f10ca356)
+[Setup / documentation](https://github.com/Haervwe/open-webui-tools#arxiv-search-tool) · [Source](https://github.com/Haervwe/open-webui-tools/blob/main/tools/arxiv_search_tool.py) · [Review evidence](https://github.com/Haervwe/open-webui-tools/blob/main/tools/arxiv_search_tool.py)
 
-The linked default-branch tree contains README, LICENSE and .gitignore only; no installable implementation was found. Legacy listing retained, not recommended for installation.
+Inspected upstream Python source (v0.3.2), Tools.search\_papers implementation and MIT license. Current implementation uses searchthearxiv.com rather than the official arXiv API. Not runtime-tested.
 
 ## Diagram Generator
 
-Legacy listing for architecture diagrams. Implementation is not available at the linked source.
+Generate cloud architecture diagrams from Python diagrams code, including AWS, Azure, GCP, Kubernetes and on-premise nodes.
 
 | Field | Details |
 | --- | --- |
 | Type | tool |
 | Use cases | coding, productivity |
-| Evidence | Implementation unavailable |
-| Source checked | 2026-10-27 |
-| Requirements | Implementation and Graphviz requirements need verification |
-| Compatibility | Unknown; no runtime test. |
-| Safety | Do not install code from unrelated mirrors to fill this missing implementation. |
-| License | See upstream license and service terms. |
+| Evidence | Source documented |
+| Source checked | 2026-12-15 |
+| Requirements | Python diagrams library; Graphviz system binary; Writable output directory |
+| Compatibility | Requires Graphviz in the Open WebUI runtime; compatible versions untested. |
+| Safety | Executes model-generated Python; a code validator is not a sandbox. Review complete code and use a restricted isolated environment. |
+| License | Check upstream source license before redistribution. |
 
-[Setup / documentation](https://github.com/newnol/openwebui-extension) · [Source](https://github.com/newnol/openwebui-extension) · [Review evidence](https://api.github.com/repos/newnol/openwebui-extension/git/trees/7708ffdf65a3396d5dd50b8a2eec66f5f10ca356)
+[Setup / documentation](https://openwebui.com/posts/diagram_generator_diagrams_as_code_46fb3d25) · [Source](https://openwebui.com/posts/diagram_generator_diagrams_as_code_46fb3d25) · [Review evidence](https://openwebui.com/posts/diagram_generator_diagrams_as_code_46fb3d25)
 
-The linked default-branch tree contains README, LICENSE and .gitignore only; no installable implementation was found. Legacy listing retained, not recommended for installation.
+Community setup documentation and code preview inspected; v0.1.0. Full source not independently downloaded or executed.
+
+## Document Generator
+
+Create Word, Excel and PowerPoint files from chat and upload them to Open WebUI storage for download.
+
+| Field | Details |
+| --- | --- |
+| Type | tool |
+| Use cases | productivity, automation |
+| Evidence | Source documented |
+| Source checked | 2026-12-15 |
+| Requirements | python-docx; openpyxl; python-pptx; aiohttp; Open WebUI user API key; Configured internal API URL and public domain |
+| Compatibility | Source header declares Open WebUI 0.4.0; compatibility with newer versions untested. |
+| Safety | Uses a user API key to upload files; protect credentials, verify file permissions and review complete code before installation. |
+| License | MIT (declared in source preview). |
+
+[Setup / documentation](https://openwebui.com/posts/document_generator_update_212026_1f0be869) · [Source](https://openwebui.com/posts/document_generator_update_212026_1f0be869) · [Review evidence](https://openwebui.com/posts/document_generator_update_212026_1f0be869)
+
+Community instructions and code preview inspected. Profile lists v3.3, but post body describes v2.1; confirm imported version. Full source not independently downloaded or executed.
 
 ## SheetProof
 
@@ -63,40 +82,21 @@ Analyze CSV and Excel uploads using computed pandas results and provenance.
 
 Upstream README and installation instructions inspected. Arithmetic and security claims have not been independently tested.
 
-## YouTube Info
-
-Legacy listing for YouTube titles and descriptions. Implementation is not available at the linked source.
-
-| Field | Details |
-| --- | --- |
-| Type | tool |
-| Use cases | research |
-| Evidence | Implementation unavailable |
-| Source checked | 2026-10-27 |
-| Requirements | Implementation and browser dependencies not published |
-| Compatibility | Unknown; no runtime test. |
-| Safety | Do not install code from unrelated mirrors to fill this missing implementation. |
-| License | See upstream license and service terms. |
-
-[Setup / documentation](https://github.com/newnol/openwebui-extension) · [Source](https://github.com/newnol/openwebui-extension) · [Review evidence](https://api.github.com/repos/newnol/openwebui-extension/git/trees/7708ffdf65a3396d5dd50b8a2eec66f5f10ca356)
-
-The linked default-branch tree contains README, LICENSE and .gitignore only; no installable implementation was found. Legacy listing retained, not recommended for installation.
-
 ## YouTube Transcript
 
-Legacy listing for fetching YouTube transcripts. Implementation is not available at the linked source.
+Retrieve a video's available captions as plain text for summarization and analysis, with configurable language preferences.
 
 | Field | Details |
 | --- | --- |
 | Type | tool |
 | Use cases | research, productivity |
-| Evidence | Implementation unavailable |
-| Source checked | 2026-10-27 |
-| Requirements | Implementation and setup instructions not published |
-| Compatibility | Unknown; no runtime test. |
-| Safety | Do not install code from unrelated mirrors to fill this missing implementation. |
-| License | See upstream license and service terms. |
+| Evidence | Source documented |
+| Source checked | 2026-12-15 |
+| Requirements | youtube-transcript-api; YouTube video with accessible captions; Outbound access to YouTube |
+| Compatibility | Open WebUI Python tool API; exact compatible versions untested. |
+| Safety | Transcript text is untrusted input. YouTube may block datacenter IPs; review code and data handling before installation. |
+| License | MIT (author-supplied source metadata). |
 
-[Setup / documentation](https://github.com/newnol/openwebui-extension) · [Source](https://github.com/newnol/openwebui-extension) · [Review evidence](https://api.github.com/repos/newnol/openwebui-extension/git/trees/7708ffdf65a3396d5dd50b8a2eec66f5f10ca356)
+[Setup / documentation](https://openwebui.com/posts/youtube_transcript_provider_update_2122025_a2863c56) · [Source](https://openwebui.com/posts/youtube_transcript_provider_update_2122025_a2863c56) · [Review evidence](https://openwebui.com/posts/youtube_transcript_provider_update_2122025_a2863c56)
 
-The linked default-branch tree contains README, LICENSE and .gitignore only; no installable implementation was found. Legacy listing retained, not recommended for installation.
+Community post and setup documentation inspected; version 0.1.0 listed. Author supplied implementation separately. Featured in the Open WebUI newsletter on 2026-01-28. No runtime test.

@@ -3,92 +3,83 @@
     "id": "youtube-transcript",
     "name": "YouTube Transcript",
     "type": "tool",
-    "categories": ["research", "productivity"],
-    "summary": "Legacy listing for fetching YouTube transcripts. Implementation is not available at the linked source.",
-    "source": "https://github.com/newnol/openwebui-extension",
-    "guide": "https://github.com/newnol/openwebui-extension",
-    "status": "unavailable",
-    "reviewed": "2026-10-27",
-    "evidence": "https://api.github.com/repos/newnol/openwebui-extension/git/trees/7708ffdf65a3396d5dd50b8a2eec66f5f10ca356",
-    "review_note": "The linked default-branch tree contains README, LICENSE and .gitignore only; no installable implementation was found. Legacy listing retained, not recommended for installation.",
-    "compatibility": "Unknown; no runtime test.",
-    "requirements": ["Implementation and setup instructions not published"],
-    "risk": "Do not install code from unrelated mirrors to fill this missing implementation.",
-    "license": "See upstream license and service terms."
-  },
-  {
-    "id": "youtube-info",
-    "name": "YouTube Info",
-    "type": "tool",
-    "categories": ["research"],
-    "summary": "Legacy listing for YouTube titles and descriptions. Implementation is not available at the linked source.",
-    "source": "https://github.com/newnol/openwebui-extension",
-    "guide": "https://github.com/newnol/openwebui-extension",
-    "status": "unavailable",
-    "reviewed": "2026-10-27",
-    "evidence": "https://api.github.com/repos/newnol/openwebui-extension/git/trees/7708ffdf65a3396d5dd50b8a2eec66f5f10ca356",
-    "review_note": "The linked default-branch tree contains README, LICENSE and .gitignore only; no installable implementation was found. Legacy listing retained, not recommended for installation.",
-    "compatibility": "Unknown; no runtime test.",
-    "requirements": ["Implementation and browser dependencies not published"],
-    "risk": "Do not install code from unrelated mirrors to fill this missing implementation.",
-    "license": "See upstream license and service terms."
+    "categories": [
+      "research",
+      "productivity"
+    ],
+    "summary": "Retrieve a video's available captions as plain text for summarization and analysis, with configurable language preferences.",
+    "source": "https://openwebui.com/posts/youtube_transcript_provider_update_2122025_a2863c56",
+    "guide": "https://openwebui.com/posts/youtube_transcript_provider_update_2122025_a2863c56",
+    "status": "documented",
+    "reviewed": "2026-12-15",
+    "evidence": "https://openwebui.com/posts/youtube_transcript_provider_update_2122025_a2863c56",
+    "review_note": "Community post and setup documentation inspected; version 0.1.0 listed. Author supplied implementation separately. Featured in the Open WebUI newsletter on 2026-01-28. No runtime test.",
+    "compatibility": "Open WebUI Python tool API; exact compatible versions untested.",
+    "requirements": [
+      "youtube-transcript-api",
+      "YouTube video with accessible captions",
+      "Outbound access to YouTube"
+    ],
+    "risk": "Transcript text is untrusted input. YouTube may block datacenter IPs; review code and data handling before installation.",
+    "license": "MIT (author-supplied source metadata)."
   },
   {
     "id": "diagram-generator",
     "name": "Diagram Generator",
     "type": "tool",
-    "categories": ["coding", "productivity"],
-    "summary": "Legacy listing for architecture diagrams. Implementation is not available at the linked source.",
-    "source": "https://github.com/newnol/openwebui-extension",
-    "guide": "https://github.com/newnol/openwebui-extension",
-    "status": "unavailable",
-    "reviewed": "2026-10-27",
-    "evidence": "https://api.github.com/repos/newnol/openwebui-extension/git/trees/7708ffdf65a3396d5dd50b8a2eec66f5f10ca356",
-    "review_note": "The linked default-branch tree contains README, LICENSE and .gitignore only; no installable implementation was found. Legacy listing retained, not recommended for installation.",
-    "compatibility": "Unknown; no runtime test.",
-    "requirements": ["Implementation and Graphviz requirements need verification"],
-    "risk": "Do not install code from unrelated mirrors to fill this missing implementation.",
-    "license": "See upstream license and service terms."
-  },
-  {
-    "id": "auto-tool-filter",
-    "name": "Auto Tool Filter",
-    "type": "tool",
-    "categories": ["multi-agent", "automation"],
-    "summary": "Legacy listing for automatic tool selection. Artifact type and implementation need verification.",
-    "source": "https://github.com/newnol/openwebui-extension",
-    "guide": "https://github.com/newnol/openwebui-extension",
-    "status": "unavailable",
-    "reviewed": "2026-10-27",
-    "evidence": "https://api.github.com/repos/newnol/openwebui-extension/git/trees/7708ffdf65a3396d5dd50b8a2eec66f5f10ca356",
-    "review_note": "The linked default-branch tree contains README, LICENSE and .gitignore only; no installable implementation was found. Legacy listing retained, not recommended for installation.",
-    "compatibility": "Unknown; no runtime test.",
-    "requirements": ["Implementation and artifact type need verification"],
-    "risk": "Do not install code from unrelated mirrors to fill this missing implementation.",
-    "license": "See upstream license and service terms."
+    "categories": [
+      "coding",
+      "productivity"
+    ],
+    "summary": "Generate cloud architecture diagrams from Python diagrams code, including AWS, Azure, GCP, Kubernetes and on-premise nodes.",
+    "source": "https://openwebui.com/posts/diagram_generator_diagrams_as_code_46fb3d25",
+    "guide": "https://openwebui.com/posts/diagram_generator_diagrams_as_code_46fb3d25",
+    "status": "documented",
+    "reviewed": "2026-12-15",
+    "evidence": "https://openwebui.com/posts/diagram_generator_diagrams_as_code_46fb3d25",
+    "review_note": "Community setup documentation and code preview inspected; v0.1.0. Full source not independently downloaded or executed.",
+    "compatibility": "Requires Graphviz in the Open WebUI runtime; compatible versions untested.",
+    "requirements": [
+      "Python diagrams library",
+      "Graphviz system binary",
+      "Writable output directory"
+    ],
+    "risk": "Executes model-generated Python; a code validator is not a sandbox. Review complete code and use a restricted isolated environment.",
+    "license": "Check upstream source license before redistribution."
   },
   {
     "id": "auto-router-model",
     "name": "Auto Router Model",
     "type": "pipe",
-    "categories": ["multi-agent", "automation"],
-    "summary": "Legacy listing for model routing. Implementation is not available at the linked source.",
-    "source": "https://github.com/newnol/openwebui-extension",
-    "guide": "https://github.com/newnol/openwebui-extension",
-    "status": "unavailable",
-    "reviewed": "2026-10-27",
-    "evidence": "https://api.github.com/repos/newnol/openwebui-extension/git/trees/7708ffdf65a3396d5dd50b8a2eec66f5f10ca356",
-    "review_note": "The linked default-branch tree contains README, LICENSE and .gitignore only; no installable implementation was found. Legacy listing retained, not recommended for installation.",
-    "compatibility": "Unknown; no runtime test.",
-    "requirements": ["Implementation and provider configuration not published"],
-    "risk": "Do not install code from unrelated mirrors to fill this missing implementation.",
-    "license": "See upstream license and service terms."
+    "categories": [
+      "multi-agent",
+      "automation"
+    ],
+    "summary": "Route chat queries to configured models using keyword priority and embedding similarity, with a fallback model.",
+    "source": "https://openwebui.com/posts/auto_router_model_8224dce3",
+    "guide": "https://openwebui.com/posts/auto_router_model_8224dce3",
+    "status": "documented",
+    "reviewed": "2026-12-15",
+    "evidence": "https://openwebui.com/posts/auto_router_model_8224dce3",
+    "review_note": "Community post and setup instructions inspected; v1.1.0. Full source not independently downloaded or executed.",
+    "compatibility": "Requires a compatible Open WebUI pipe API and an OpenAI-compatible embedding endpoint; runtime compatibility untested.",
+    "requirements": [
+      "scikit-learn",
+      "numpy",
+      "httpx",
+      "OpenAI-compatible embedding endpoint and API key",
+      "Configured model IDs and fallback"
+    ],
+    "risk": "Query content is sent to the embedding provider; protect credentials, restrict model access and review routing costs and data policies.",
+    "license": "MIT (declared in upstream post)."
   },
   {
     "id": "sheetproof",
     "name": "SheetProof",
     "type": "tool",
-    "categories": ["productivity"],
+    "categories": [
+      "productivity"
+    ],
     "summary": "Analyze CSV and Excel uploads using computed pandas results and provenance.",
     "source": "https://github.com/Almehmadi-Ai/sheetproof",
     "guide": "https://github.com/Almehmadi-Ai/sheetproof#installation",
@@ -97,7 +88,11 @@
     "evidence": "https://github.com/Almehmadi-Ai/sheetproof#installation",
     "review_note": "Upstream README and installation instructions inspected. Arithmetic and security claims have not been independently tested.",
     "compatibility": "Upstream README states Open WebUI 0.5.0+; not independently runtime-tested.",
-    "requirements": ["Open WebUI administrator access", "Tool-capable model", "pandas, numpy, openpyxl and xlrd; see upstream versions"],
+    "requirements": [
+      "Open WebUI administrator access",
+      "Tool-capable model",
+      "pandas, numpy, openpyxl and xlrd; see upstream versions"
+    ],
     "risk": "Server-side Python reads uploaded files. Tool results may be sent to your selected model provider.",
     "license": "MIT, as stated upstream."
   },
@@ -105,7 +100,10 @@
     "id": "sheetproof-router",
     "name": "SheetProof Router",
     "type": "function",
-    "categories": ["productivity", "security"],
+    "categories": [
+      "productivity",
+      "security"
+    ],
     "summary": "Companion filter that routes spreadsheet chats to SheetProof and audits reported figures.",
     "source": "https://github.com/Almehmadi-Ai/sheetproof",
     "guide": "https://github.com/Almehmadi-Ai/sheetproof#installation",
@@ -114,7 +112,10 @@
     "evidence": "https://github.com/Almehmadi-Ai/sheetproof#installation",
     "review_note": "Upstream documents a separate filter and setup. Requires the companion tool; not a standalone spreadsheet engine.",
     "compatibility": "Upstream README states Open WebUI 0.5.0+; not independently runtime-tested.",
-    "requirements": ["SheetProof tool", "Administrator permission to install a filter"],
+    "requirements": [
+      "SheetProof tool",
+      "Administrator permission to install a filter"
+    ],
     "risk": "Server-side filter changes retrieval and tool selection. Audit warnings are not a guarantee of correct answers.",
     "license": "MIT, as stated upstream."
   },
@@ -122,7 +123,10 @@
     "id": "openwebui-stack",
     "name": "Open WebUI reference stack",
     "type": "stack",
-    "categories": ["self-hosting", "coding"],
+    "categories": [
+      "self-hosting",
+      "coding"
+    ],
     "summary": "Compose example combining Open WebUI, LiteLLM, Open Terminal and PostgreSQL.",
     "source": "https://github.com/newnol/awesome-openwebui-stack/tree/main/stacks/openwebui-stack",
     "guide": "https://github.com/newnol/awesome-openwebui-stack/tree/main/stacks/openwebui-stack#quick-start-run-open-webui-in-a-few-minutes",
@@ -131,7 +135,11 @@
     "evidence": "https://github.com/newnol/awesome-openwebui-stack/tree/main/stacks/openwebui-stack#quick-start-run-open-webui-in-a-few-minutes",
     "review_note": "Example infrastructure, not a production-ready or security-audited distribution.",
     "compatibility": "Compose inspected only; no end-to-end deployment test.",
-    "requirements": ["Docker Compose v2", "Provider credentials as needed", "Review .env and external network configuration"],
+    "requirements": [
+      "Docker Compose v2",
+      "Provider credentials as needed",
+      "Review .env and external network configuration"
+    ],
     "risk": "Example exposes service ports and contains fallback secrets. Harden before shared or internet-facing deployment.",
     "license": "Repository MIT; component licenses are separate."
   },
@@ -139,7 +147,10 @@
     "id": "litellm",
     "name": "LiteLLM",
     "type": "integration",
-    "categories": ["self-hosting", "automation"],
+    "categories": [
+      "self-hosting",
+      "automation"
+    ],
     "summary": "Connect model providers through an OpenAI-compatible proxy endpoint.",
     "source": "https://github.com/BerriAI/litellm",
     "guide": "https://docs.openwebui.com/getting-started/quick-start/connect-a-provider/starting-with-openai-compatible/",
@@ -148,7 +159,11 @@
     "evidence": "https://docs.openwebui.com/getting-started/quick-start/connect-a-provider/starting-with-openai-compatible/",
     "review_note": "Open WebUI provider documentation describes the LiteLLM connection.",
     "compatibility": "Use the OpenAI-compatible connection guide for your version; no runtime test.",
-    "requirements": ["Reachable LiteLLM proxy", "Provider credentials for hosted models", "Open WebUI admin connection"],
+    "requirements": [
+      "Reachable LiteLLM proxy",
+      "Provider credentials for hosted models",
+      "Open WebUI admin connection"
+    ],
     "risk": "Requests and credentials pass through the proxy. Restrict administrative keys and review provider data handling.",
     "license": "See upstream license and service terms."
   },
@@ -156,7 +171,9 @@
     "id": "ollama",
     "name": "Ollama",
     "type": "integration",
-    "categories": ["self-hosting"],
+    "categories": [
+      "self-hosting"
+    ],
     "summary": "Connect a local model server through Open WebUI's Ollama connection.",
     "source": "https://github.com/ollama/ollama",
     "guide": "https://docs.openwebui.com/getting-started/quick-start/connect-a-provider/starting-with-ollama/",
@@ -165,7 +182,11 @@
     "evidence": "https://docs.openwebui.com/getting-started/quick-start/connect-a-provider/starting-with-ollama/",
     "review_note": "Open WebUI provider documentation inspected.",
     "compatibility": "Follow the Ollama connection guide for your installed version; no runtime test.",
-    "requirements": ["Reachable Ollama server", "Downloaded model", "RAM or GPU capacity appropriate to the model"],
+    "requirements": [
+      "Reachable Ollama server",
+      "Downloaded model",
+      "RAM or GPU capacity appropriate to the model"
+    ],
     "risk": "Keep the model endpoint private. Local inference does not make external search or other configured services local.",
     "license": "See upstream license and service terms."
   },
@@ -173,16 +194,23 @@
     "id": "searxng",
     "name": "SearXNG",
     "type": "integration",
-    "categories": ["research", "self-hosting"],
+    "categories": [
+      "research",
+      "self-hosting"
+    ],
     "summary": "Use a self-hosted metasearch service with Open WebUI web search.",
     "source": "https://github.com/searxng/searxng",
-    "guide": "https://docs.openwebui.com/features/chat-conversations/web-search/providers/searxng/",
+    "guide": "https://docs.openwebui.com/features/web-search/",
     "status": "documented",
     "reviewed": "2026-10-27",
-    "evidence": "https://docs.openwebui.com/features/chat-conversations/web-search/providers/searxng/",
+    "evidence": "https://docs.openwebui.com/features/web-search/",
     "review_note": "Provider integration guide inspected; this is not an upstream-supported deployment guarantee.",
     "compatibility": "Community-contributed setup guide hosted by Open WebUI; no runtime test.",
-    "requirements": ["Reachable SearXNG service", "JSON search output enabled", "Open WebUI web-search configuration"],
+    "requirements": [
+      "Reachable SearXNG service",
+      "JSON search output enabled",
+      "Open WebUI web-search configuration"
+    ],
     "risk": "Search queries leave your instance for upstream engines. Review egress, rate limits and exposure of the search endpoint.",
     "license": "See upstream license and service terms."
   },
@@ -190,7 +218,11 @@
     "id": "open-terminal",
     "name": "Open Terminal",
     "type": "integration",
-    "categories": ["coding", "automation", "self-hosting"],
+    "categories": [
+      "coding",
+      "automation",
+      "self-hosting"
+    ],
     "summary": "Give model tools access to a separate shell and file workspace.",
     "source": "https://github.com/open-webui/open-terminal",
     "guide": "https://docs.openwebui.com/features/open-terminal/setup/connecting/",
@@ -199,7 +231,12 @@
     "evidence": "https://docs.openwebui.com/features/open-terminal/setup/connecting/",
     "review_note": "Open WebUI connection and security documentation inspected. Container isolation is not a security audit.",
     "compatibility": "Follow the current integration guide for your version; no runtime test.",
-    "requirements": ["Open Terminal service", "Strong API key", "Administrator-managed integration", "Capable tool-calling model"],
+    "requirements": [
+      "Open Terminal service",
+      "Strong API key",
+      "Administrator-managed integration",
+      "Capable tool-calling model"
+    ],
     "risk": "Runs arbitrary commands. Restrict mounts and network access, set resource limits and review isolation before use.",
     "license": "See upstream license and service terms."
   },
@@ -229,5 +266,81 @@
     ],
     "risk": "Coding agents can execute commands and access files with terminal privileges. CLI approvals and tool restrictions vary; never expose terminal credentials or mount the host Docker socket for untrusted users.",
     "license": "Open Terminal is MIT-licensed; coding agent CLIs and model providers have separate terms."
+  },
+  {
+    "id": "document-generator",
+    "name": "Document Generator",
+    "type": "tool",
+    "categories": [
+      "productivity",
+      "automation"
+    ],
+    "summary": "Create Word, Excel and PowerPoint files from chat and upload them to Open WebUI storage for download.",
+    "source": "https://openwebui.com/posts/document_generator_update_212026_1f0be869",
+    "guide": "https://openwebui.com/posts/document_generator_update_212026_1f0be869",
+    "status": "documented",
+    "reviewed": "2026-12-15",
+    "evidence": "https://openwebui.com/posts/document_generator_update_212026_1f0be869",
+    "review_note": "Community instructions and code preview inspected. Profile lists v3.3, but post body describes v2.1; confirm imported version. Full source not independently downloaded or executed.",
+    "compatibility": "Source header declares Open WebUI 0.4.0; compatibility with newer versions untested.",
+    "requirements": [
+      "python-docx",
+      "openpyxl",
+      "python-pptx",
+      "aiohttp",
+      "Open WebUI user API key",
+      "Configured internal API URL and public domain"
+    ],
+    "risk": "Uses a user API key to upload files; protect credentials, verify file permissions and review complete code before installation.",
+    "license": "MIT (declared in source preview)."
+  },
+  {
+    "id": "arxiv-search",
+    "name": "arXiv Search",
+    "type": "tool",
+    "categories": [
+      "research",
+      "productivity"
+    ],
+    "summary": "Find academic papers by topic via searchthearxiv.com and return titles, authors, abstracts and paper links.",
+    "source": "https://github.com/Haervwe/open-webui-tools/blob/main/tools/arxiv_search_tool.py",
+    "guide": "https://github.com/Haervwe/open-webui-tools#arxiv-search-tool",
+    "status": "documented",
+    "reviewed": "2026-12-15",
+    "evidence": "https://github.com/Haervwe/open-webui-tools/blob/main/tools/arxiv_search_tool.py",
+    "review_note": "Inspected upstream Python source (v0.3.2), Tools.search_papers implementation and MIT license. Current implementation uses searchthearxiv.com rather than the official arXiv API. Not runtime-tested.",
+    "compatibility": "Source header declares Open WebUI 0.6.0; newer versions and external endpoint availability untested.",
+    "requirements": [
+      "aiohttp",
+      "pydantic",
+      "Outbound access to searchthearxiv.com",
+      "Optional Open WebUI embeddings for semantic ranking"
+    ],
+    "risk": "Search terms are sent to an external service; avoid confidential queries, treat retrieved text as untrusted and verify paper metadata.",
+    "license": "MIT (upstream repository)."
+  },
+  {
+    "id": "markdown-normalizer",
+    "name": "Markdown Normalizer",
+    "type": "function",
+    "categories": [
+      "productivity",
+      "coding"
+    ],
+    "summary": "Repair common LLM output formatting issues in Markdown, code fences, LaTeX, tables and Mermaid diagrams.",
+    "source": "https://github.com/Fu-Jie/openwebui-extensions/blob/main/plugins/filters/markdown_normalizer/markdown_normalizer.py",
+    "guide": "https://github.com/Fu-Jie/openwebui-extensions/blob/main/plugins/filters/markdown_normalizer/README.md",
+    "status": "documented",
+    "reviewed": "2026-12-15",
+    "evidence": "https://github.com/Fu-Jie/openwebui-extensions/blob/main/plugins/filters/markdown_normalizer/markdown_normalizer.py",
+    "review_note": "Inspected upstream Python source header and implementation, installation README, version 1.2.9 and MIT repository license. Highlighted in official Community Plugins documentation. Upstream has test files; not independently executed.",
+    "compatibility": "Open WebUI filter function API; exact supported version range not confirmed.",
+    "requirements": [
+      "Open WebUI admin access to install functions",
+      "pydantic",
+      "fastapi"
+    ],
+    "risk": "Server-side Python modifies model output; review code and validate transformations on representative technical content before enabling globally.",
+    "license": "MIT (upstream repository)."
   }
 ]

@@ -14,6 +14,12 @@ Find Open WebUI tools, functions, pipes, integrations and reference stacks **by 
 
 | Your goal | Start with | What to check |
 | --- | --- | --- |
+| Find academic papers | [arXiv Search](catalog/tools.md#arxiv-search) | External search service and query privacy |
+| Repair Markdown and diagrams | [Markdown Normalizer](catalog/functions.md#markdown-normalizer) | Server-side filter, output integrity |
+| Generate Office documents | [Document Generator](catalog/tools.md#document-generator) | User API key, file permissions |
+| Summarize YouTube videos | [YouTube Transcript](catalog/tools.md#youtube-transcript) | Available captions, language and network access |
+| Draw cloud architecture | [Diagram Generator](catalog/tools.md#diagram-generator) | Graphviz, isolated code execution |
+| Automatically choose a model | [Auto Router Model](catalog/pipes.md#auto-router-model) | Embeddings, provider privacy and model access |
 | Analyze CSV or Excel | [SheetProof](catalog/tools.md#sheetproof) + [Router](catalog/functions.md#sheetproof-router) | Tool-calling model, Python dependencies, file privacy |
 | Use local models | [Ollama](catalog/integrations.md#ollama) | Model resources and server connectivity |
 | Connect model providers | [LiteLLM](catalog/integrations.md#litellm) | Provider keys, proxy permissions, data handling |
@@ -26,7 +32,7 @@ Find Open WebUI tools, functions, pipes, integrations and reference stacks **by 
 
 The website provides text search, filters for use case/type/evidence, a three-entry comparison, shareable filter URLs, mobile layouts and a light/dark theme. There is no sign-in, installation service, analytics tracker or API token requirement for browsing. The explorer loads only local static assets; the separate Docsify guide viewer retains its existing CDN dependencies.
 
-Every listing states its requirements, compatibility limitations, safety notes, source-review date and evidence link. **Source documented is not the same as tested, audited, maintained or endorsed.** Five legacy listings currently have no implementation at their linked source and are hidden from the explorer by default, but retained with explicit warnings in Markdown.
+Every listing states its requirements, compatibility limitations, safety notes, source-review date and evidence link. **Source documented is not the same as tested, audited, maintained or endorsed.** The current catalog contains no unavailable listings; entries without evidence of an implementation are excluded. Community extensions link to their original posts.
 
 ## Browse the collection
 

@@ -8,6 +8,13 @@ You do not need to clone this repository to discover an add-on. Choose a goal, i
 
 | I want to... | Read first |
 | --- | --- |
+| Find academic papers | [arXiv Search](catalog/tools.md#arxiv-search) |
+| Repair Markdown output | [Markdown Normalizer](catalog/functions.md#markdown-normalizer) |
+| Generate Office files | [Document Generator](catalog/tools.md#document-generator) |
+| Analyze YouTube captions | [YouTube Transcript](catalog/tools.md#youtube-transcript) |
+| Draw cloud architecture | [Diagram Generator](catalog/tools.md#diagram-generator); review code execution risks |
+| Route to different models | [Auto Router Model](catalog/pipes.md#auto-router-model) |
+| Compare model API providers | [Community provider guide](catalog/learning-resources.md#community-additions-welcome) |
 | Analyze a spreadsheet | [SheetProof](catalog/tools.md#sheetproof) and its optional [Router](catalog/functions.md#sheetproof-router) |
 | Connect a local model | [Ollama](catalog/integrations.md#ollama) |
 | Connect several model providers | [LiteLLM](catalog/integrations.md#litellm) |
@@ -48,4 +55,4 @@ A source-review date is not a release date or runtime-test date. See [review cri
 2. Use a non-production instance with non-sensitive test data and restricted credentials. Review code and permissions, especially for server-side Python, browsers or shell execution.
 3. Install using the upstream instructions, run its sample scenario, and record expected versus actual results. Remove the add-on and revoke test credentials when finished.
 
-The [official plugin documentation](https://docs.openwebui.com/features/extensibility/plugin/) explains extension concepts. Report outdated listings through [contributing](CONTRIBUTING.md); report implementation defects to the upstream project.
+The [official plugin documentation](https://docs.openwebui.com/getting-started/essentials/) explains extension concepts. Report outdated listings through [contributing](CONTRIBUTING.md); report implementation defects to the upstream project.
