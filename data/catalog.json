@@ -342,5 +342,28 @@
     ],
     "risk": "Server-side Python modifies model output; review code and validate transformations on representative technical content before enabling globally.",
     "license": "MIT (upstream repository)."
+  },
+  {
+    "id": "health-vietnam",
+    "name": "Health Vietnam",
+    "type": "integration",
+    "categories": [
+      "research",
+      "productivity"
+    ],
+    "summary": "Connect Open WebUI to Health Vietnam's zero-auth Streamable HTTP MCP server for deterministic WHO Asia-Pacific clinical calculators and evidence-referenced medical guides.",
+    "source": "https://github.com/healthvietnam/healthvietnam.com",
+    "guide": "https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md",
+    "status": "documented",
+    "reviewed": "2026-12-16",
+    "evidence": "https://healthvietnam.com/mcp",
+    "review_note": "Inspected upstream repository documentation and mcp/README.md. Public documentation, 5 SKILL.md agent skills, and localized clinical guides are CC-BY-4.0; the hosted MCP backend is proprietary and no runtime test was performed here.",
+    "compatibility": "Streamable HTTP MCP server at https://healthvietnam.com/mcp with zero authentication; connect through Open WebUI external tool / MCP server settings; no runtime test.",
+    "requirements": [
+      "Open WebUI version supporting Streamable HTTP MCP or OpenAPI external tools",
+      "Outbound HTTPS access to healthvietnam.com"
+    ],
+    "risk": "Sends user-provided calculation inputs to a hosted third-party endpoint. Outputs are informational health references only and do not diagnose conditions or replace clinical care.",
+    "license": "CC-BY-4.0 (repository documentation, Agent Skills, and clinical guides; hosted MCP backend is proprietary)"
   }
 ]

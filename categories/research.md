@@ -7,5 +7,6 @@
 > Source documented means source or setup instructions were inspected, not runtime-tested or security-audited. Unavailable entries are historical references, not installation recommendations.
 
 - [arXiv Search](../catalog/tools.md#arxiv-search) (tool; **Source documented**) - Find academic papers by topic via searchthearxiv.com and return titles, authors, abstracts and paper links.
+- [Health Vietnam](../catalog/integrations.md#health-vietnam) (integration; **Source documented**) - Connect Open WebUI to Health Vietnam's zero-auth Streamable HTTP MCP server for deterministic WHO Asia-Pacific clinical calculators and evidence-referenced medical guides.
 - [SearXNG](../catalog/integrations.md#searxng) (integration; **Source documented**) - Use a self-hosted metasearch service with Open WebUI web search.
 - [YouTube Transcript](../catalog/tools.md#youtube-transcript) (tool; **Source documented**) - Retrieve a video's available captions as plain text for summarization and analysis, with configurable language preferences.
