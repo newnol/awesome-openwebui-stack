@@ -12,6 +12,7 @@
 | [Auto Router Model](pipes.md#auto-router-model) | pipe | multi-agent, automation | Source documented |
 | [Diagram Generator](tools.md#diagram-generator) | tool | coding, productivity | Source documented |
 | [Document Generator](tools.md#document-generator) | tool | productivity, automation | Source documented |
+| [Health Vietnam](integrations.md#health-vietnam) | integration | research, productivity | Source documented |
 | [LiteLLM](integrations.md#litellm) | integration | self-hosting, automation | Source documented |
 | [Markdown Normalizer](functions.md#markdown-normalizer) | function | productivity, coding | Source documented |
 | [Ollama](integrations.md#ollama) | integration | self-hosting | Source documented |

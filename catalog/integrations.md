@@ -6,6 +6,25 @@
 
 > Source documented means source or setup instructions were inspected, not runtime-tested or security-audited. Unavailable entries are historical references, not installation recommendations.
 
+## Health Vietnam
+
+Connect Open WebUI to Health Vietnam's zero-auth Streamable HTTP MCP server for deterministic WHO Asia-Pacific clinical calculators and evidence-referenced medical guides.
+
+| Field | Details |
+| --- | --- |
+| Type | integration |
+| Use cases | research, productivity |
+| Evidence | Source documented |
+| Source checked | 2026-12-16 |
+| Requirements | Open WebUI version supporting Streamable HTTP MCP or OpenAPI external tools; Outbound HTTPS access to healthvietnam.com |
+| Compatibility | Streamable HTTP MCP server at https://healthvietnam.com/mcp with zero authentication; connect through Open WebUI external tool / MCP server settings; no runtime test. |
+| Safety | Sends user-provided calculation inputs to a hosted third-party endpoint. Outputs are informational health references only and do not diagnose conditions or replace clinical care. |
+| License | CC-BY-4.0 (repository documentation, Agent Skills, and clinical guides; hosted MCP backend is proprietary) |
+
+[Setup / documentation](https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md) · [Source](https://github.com/healthvietnam/healthvietnam.com) · [Review evidence](https://healthvietnam.com/mcp)
+
+Inspected upstream repository documentation and mcp/README.md. Public documentation, 5 SKILL.md agent skills, and localized clinical guides are CC-BY-4.0; the hosted MCP backend is proprietary and no runtime test was performed here.
+
 ## LiteLLM
 
 Connect model providers through an OpenAI-compatible proxy endpoint.

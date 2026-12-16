@@ -9,6 +9,7 @@
 - [arXiv Search](../catalog/tools.md#arxiv-search) (tool; **Source documented**) - Find academic papers by topic via searchthearxiv.com and return titles, authors, abstracts and paper links.
 - [Diagram Generator](../catalog/tools.md#diagram-generator) (tool; **Source documented**) - Generate cloud architecture diagrams from Python diagrams code, including AWS, Azure, GCP, Kubernetes and on-premise nodes.
 - [Document Generator](../catalog/tools.md#document-generator) (tool; **Source documented**) - Create Word, Excel and PowerPoint files from chat and upload them to Open WebUI storage for download.
+- [Health Vietnam](../catalog/integrations.md#health-vietnam) (integration; **Source documented**) - Connect Open WebUI to Health Vietnam's zero-auth Streamable HTTP MCP server for deterministic WHO Asia-Pacific clinical calculators and evidence-referenced medical guides.
 - [Markdown Normalizer](../catalog/functions.md#markdown-normalizer) (function; **Source documented**) - Repair common LLM output formatting issues in Markdown, code fences, LaTeX, tables and Mermaid diagrams.
 - [SheetProof](../catalog/tools.md#sheetproof) (tool; **Source documented**) - Analyze CSV and Excel uploads using computed pandas results and provenance.
 - [SheetProof Router](../catalog/functions.md#sheetproof-router) (function; **Source documented**) - Companion filter that routes spreadsheet chats to SheetProof and audits reported figures.
